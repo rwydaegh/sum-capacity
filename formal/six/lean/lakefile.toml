@@ -1,0 +1,15 @@
+name = "Six"
+version = "0.1.0"
+defaultTargets = ["Six"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "Letters"
+path = "../../lean"
+
+[[lean_lib]]
+name = "Six"

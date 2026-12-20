@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper below."
+title: "Sum capacity at every power for symmetric Gaussian interference channels with sufficiently weak interference"
+authors:
+  - family-names: Wydaeghe
+    given-names: Robin
+    orcid: "https://orcid.org/0000-0002-1374-0118"
+    affiliation: "Department of Information Technology, Ghent University–imec, Belgium"
+version: "1"
+date-released: 2026-12-20
+repository-code: "https://github.com/rwydaegh/sum-capacity"
+url: "https://github.com/rwydaegh/sum-capacity/releases/tag/v1.0"
+preferred-citation:
+  type: generic
+  title: "Sum capacity at every power for symmetric Gaussian interference channels with sufficiently weak interference"
+  authors:
+    - family-names: Wydaeghe
+      given-names: Robin
+      orcid: "https://orcid.org/0000-0002-1374-0118"
+      affiliation: "Department of Information Technology, Ghent University–imec, Belgium"
+  year: 2026
+  version: "1"
+  url: "https://github.com/rwydaegh/sum-capacity/releases/tag/v1.0"
