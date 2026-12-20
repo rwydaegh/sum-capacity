@@ -2,7 +2,7 @@
 
 Robin Wydaeghe | Department of Information Technology, Ghent University–imec, Belgium | 20 December 2026
 
-[Paper (PDF)](paper.pdf) | [Lean supplement (ZIP)](https://github.com/rwydaegh/sum-capacity/releases/download/v1.0/six-regimes-lean.zip) | [Proof guide](SCOPE.md) | [Kernel checks](formal/six/lean/REPLAY.txt)
+[Paper (PDF)](paper.pdf) | [Zenodo](https://doi.org/10.5281/zenodo.25436839) | [Website](https://robinwydaeghe.com/sum-capacity/) | [Lean supplement (ZIP)](https://github.com/rwydaegh/sum-capacity/releases/download/v1.0/six-regimes-lean.zip) | [Proof guide](SCOPE.md) | [Kernel checks](formal/six/lean/REPLAY.txt)
 
 When should two senders take turns? If they have equal power budgets and the interference is sufficiently weak, we give the highest combined rate at every power. The formula changes at five powers. At low powers, both senders transmit and each receiver treats interference as noise. At intermediate powers the senders take turns. At higher powers both receivers decode part of the interference.
 
@@ -27,7 +27,7 @@ The only expected axioms are `propext`, `Classical.choice` and `Quot.sound`. Lea
 
 ## Citation
 
-Robin Wydaeghe (2026). *Sum capacity at every power for symmetric Gaussian interference channels with sufficiently weak interference*. [Version 1](https://github.com/rwydaegh/sum-capacity/releases/tag/v1.0).
+Robin Wydaeghe (2026). *Sum capacity at every power for symmetric Gaussian interference channels with sufficiently weak interference*. Version 1. Zenodo. [doi:10.5281/zenodo.25436840](https://doi.org/10.5281/zenodo.25436840).
 
 The [Gaussian counterexample](https://github.com/rwydaegh/gaussian-hk) and the [fixed-length counterexamples](https://github.com/rwydaegh/hk-fixed-length) concern other channels. Here the two power budgets are equal and the common cross power gain is sufficiently small.
 

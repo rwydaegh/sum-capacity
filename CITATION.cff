@@ -9,7 +9,7 @@ authors:
 version: "1"
 date-released: 2026-12-20
 repository-code: "https://github.com/rwydaegh/sum-capacity"
-url: "https://github.com/rwydaegh/sum-capacity/releases/tag/v1.0"
+url: "https://robinwydaeghe.com/sum-capacity/"
 preferred-citation:
   type: generic
   title: "Sum capacity at every power for symmetric Gaussian interference channels with sufficiently weak interference"
@@ -20,4 +20,4 @@ preferred-citation:
       affiliation: "Department of Information Technology, Ghent University–imec, Belgium"
   year: 2026
   version: "1"
-  url: "https://github.com/rwydaegh/sum-capacity/releases/tag/v1.0"
+  doi: "10.5281/zenodo.25436840"
